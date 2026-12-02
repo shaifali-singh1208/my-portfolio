@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Sitemap: https://shaifali-singh1208.github.io/my-portfolio/sitemap.xml
+
+# Disallow crawling of build files
+Disallow: /static/
+Disallow: /*.js$
+Disallow: /*.css$
+Disallow: /*.map$
